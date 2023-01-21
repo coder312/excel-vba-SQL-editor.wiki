@@ -1,7 +1,8 @@
 Welcome to the excel-vba-SQL-editor wiki!
 
+Please note, that the code is just a sample and you need to use the correct server name, database name, username, password, table name and column names in the code.
 
-this code is written in VBA (Visual Basic for Applications), which is the programming language used for creating macros and automating tasks in Microsoft Excel.
+This code is written in VBA (Visual Basic for Applications), which is the programming language used for creating macros and automating tasks in Microsoft Excel.
 You can run this code in excel by
 
 Open excel
